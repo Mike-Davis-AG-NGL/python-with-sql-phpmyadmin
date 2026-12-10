@@ -2,11 +2,20 @@ import mysql.connector
 
 def insert_student(name, age, email):
 
-    # Connect to MySQL
+    # Connect to MySQL - PhpMyAdmin
     conn = mysql.connector.connect(
         host="localhost",
-        user="admin",
+        user="admin", 
         password="Password@123",
+        database="StudentDB",
+        port=3306
+    )
+
+    # Connect to MySQL - MySqlWorkbench
+    conn = mysql.connector.connect(
+        host="localhost",
+        user="root", 
+        password="Root@123",
         database="StudentDB",
         port=3306
     )
